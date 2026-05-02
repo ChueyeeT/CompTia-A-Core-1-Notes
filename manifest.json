@@ -1,0 +1,8 @@
+{
+  "name": "CompTIA A+ Core 1 Notes",
+  "short_name": "A+ Notes",
+  "start_url": "./comptia_a_plus_core1_study_guide.html",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1a3a5c"
+}

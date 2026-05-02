@@ -3,6 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="A+ Notes">
+<link rel="manifest" href="manifest.json">
 <title>CompTIA A+ 220-1201 Core 1 Study Guide — Andrew Ramdayal</title>
 <style>
   body { font-family: Calibri, Arial, sans-serif; margin: 0; padding: 0; background: #f4f6f9; color: #222; }
@@ -1013,5 +1017,10 @@
   </p>
 
 </div>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
 </body>
 </html>
