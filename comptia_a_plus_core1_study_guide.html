@@ -1,0 +1,1017 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CompTIA A+ 220-1201 Core 1 Study Guide — Andrew Ramdayal</title>
+<style>
+  body { font-family: Calibri, Arial, sans-serif; margin: 0; padding: 0; background: #f4f6f9; color: #222; }
+  .cover { background: linear-gradient(135deg, #1a3a5c, #2d7dd2); color: white; padding: 60px 40px; text-align: center; }
+  .cover h1 { font-size: 2.6em; margin-bottom: 10px; }
+  .cover h2 { font-size: 1.4em; font-weight: normal; margin: 0; opacity: 0.85; }
+  .cover .badge { display: inline-block; background: #f0b429; color: #1a1a1a; border-radius: 20px; padding: 6px 18px; margin-top: 18px; font-weight: bold; font-size: 1em; }
+  nav { background: #1a3a5c; padding: 14px 30px; position: sticky; top: 0; z-index: 100; }
+  nav a { color: #a8d4ff; text-decoration: none; margin-right: 18px; font-size: 0.92em; }
+  nav a:hover { color: white; }
+  .container { max-width: 1050px; margin: 0 auto; padding: 30px 20px; }
+  h2.domain { font-size: 1.7em; color: #1a3a5c; border-left: 6px solid #2d7dd2; padding-left: 14px; margin-top: 50px; }
+  h3 { color: #2d5f8a; margin-top: 28px; }
+  h4 { color: #444; margin-bottom: 4px; }
+  .domain-header { background: #e8f1fb; border-radius: 8px; padding: 14px 20px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; }
+  .domain-header .pct { font-size: 1.4em; font-weight: bold; color: #2d7dd2; }
+  .tip-box { background: #fff8e1; border-left: 5px solid #f0b429; padding: 12px 16px; border-radius: 6px; margin: 14px 0; }
+  .tip-box strong { color: #a07800; }
+  .mnemonic { background: #e8f5e9; border-left: 5px solid #43a047; padding: 12px 16px; border-radius: 6px; margin: 14px 0; }
+  .mnemonic strong { color: #2e7d32; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95em; }
+  th { background: #1a3a5c; color: white; padding: 10px 12px; text-align: left; }
+  td { padding: 9px 12px; border-bottom: 1px solid #dde3ea; }
+  tr:nth-child(even) { background: #f0f4f9; }
+  .qa-block { background: white; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.09); margin: 16px 0; padding: 18px 20px; }
+  .question { font-weight: bold; color: #1a3a5c; margin-bottom: 10px; }
+  .options { margin-left: 10px; }
+  .options p { margin: 4px 0; }
+  .answer { margin-top: 12px; padding: 10px 14px; background: #e8f5e9; border-radius: 6px; border-left: 4px solid #43a047; }
+  .answer strong { color: #2e7d32; }
+  .exam-tip { background: #fce4ec; border-left: 5px solid #e53935; padding: 12px 16px; border-radius: 6px; margin: 12px 0; }
+  .exam-tip strong { color: #b71c1c; }
+  .section-divider { border: none; border-top: 3px solid #dde3ea; margin: 50px 0; }
+  ul li { margin-bottom: 5px; }
+  .toc { background: white; border-radius: 8px; padding: 22px 28px; box-shadow: 0 1px 4px rgba(0,0,0,0.09); margin: 24px 0; }
+  .toc h3 { margin-top: 0; color: #1a3a5c; }
+  .toc ol { margin: 0; padding-left: 20px; }
+  .toc li { margin-bottom: 6px; }
+  .toc a { color: #2d7dd2; text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+  .acronym-table th { background: #2d5f8a; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  @media print { nav { display: none; } }
+  @media (max-width: 640px) {
+    .cover { padding: 36px 18px; }
+    .cover h1 { font-size: 1.7em; }
+    .cover h2 { font-size: 1.1em; }
+    nav { padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+    nav a { margin-right: 0; font-size: 0.88em; }
+    .container { padding: 18px 12px; }
+    h2.domain { font-size: 1.3em; margin-top: 36px; }
+    .domain-header { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .qa-block { padding: 14px 12px; }
+    th, td { padding: 8px 8px; font-size: 0.88em; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <h1>CompTIA A+ 220-1201 Core 1</h1>
+  <h2>Complete Study Guide &amp; Exam Prep</h2>
+  <div class="badge">Based on Andrew Ramdayal's Udemy Course</div>
+</div>
+
+<nav>
+  <a href="#toc">Contents</a>
+  <a href="#domain1">Mobile Devices</a>
+  <a href="#domain2">Networking</a>
+  <a href="#domain3">Hardware</a>
+  <a href="#domain4">Virtualization</a>
+  <a href="#domain5">Troubleshooting</a>
+  <a href="#practice">Practice Q&amp;A</a>
+  <a href="#acronyms">Acronyms</a>
+  <a href="#examtips">Exam Tips</a>
+</nav>
+
+<div class="container">
+
+  <div class="toc" id="toc">
+    <h3>Table of Contents</h3>
+    <ol>
+      <li><a href="#domain1">Domain 1: Mobile Devices (15%)</a></li>
+      <li><a href="#domain2">Domain 2: Networking (20%)</a></li>
+      <li><a href="#domain3">Domain 3: Hardware (25%)</a></li>
+      <li><a href="#domain4">Domain 4: Virtualization &amp; Cloud Computing (11%)</a></li>
+      <li><a href="#domain5">Domain 5: Hardware &amp; Network Troubleshooting (29%)</a></li>
+      <li><a href="#practice">Practice Questions (50+)</a></li>
+      <li><a href="#acronyms">Acronym Cheat Sheet</a></li>
+      <li><a href="#examtips">Exam Tips &amp; Strategies</a></li>
+    </ol>
+  </div>
+
+  <!-- ===================== DOMAIN 1 ===================== -->
+  <h2 class="domain" id="domain1">Domain 1: Mobile Devices</h2>
+  <div class="domain-header">
+    <span>Laptop hardware, displays, mobile connectivity, accessories</span>
+    <span class="pct">15%</span>
+  </div>
+
+  <h3>1.1 Laptop Hardware Components</h3>
+  <ul>
+    <li><strong>RAM:</strong> Laptops use SO-DIMM (Small Outline DIMM). Desktops use DIMM.</li>
+    <li><strong>Storage:</strong> 2.5" SATA HDDs/SSDs or M.2 NVMe/SATA drives. M.2 is the newer standard.</li>
+    <li><strong>CPU:</strong> Soldered to motherboard in most modern laptops — not user-replaceable.</li>
+    <li><strong>GPU:</strong> Integrated (shares system RAM) or dedicated (has its own VRAM). Integrated saves battery.</li>
+    <li><strong>Battery:</strong> Lithium-Ion (Li-Ion) and Lithium-Polymer (LiPo). LiPo can be shaped to fit any form factor.</li>
+    <li><strong>DC Jack:</strong> The power connector where the charger plugs in.</li>
+    <li><strong>Thermal paste:</strong> Applied between CPU and heat sink to transfer heat efficiently.</li>
+    <li><strong>Keyboard/Trackpad:</strong> Connected via ribbon cables; replaceable on most laptops.</li>
+    <li><strong>Wi-Fi card:</strong> Usually a Mini PCIe or M.2 card; replaceable on most laptops.</li>
+  </ul>
+
+  <div class="tip-box">
+    <strong>Andrew's Tip:</strong> On the exam, when they say "laptop" and ask about RAM type — always answer SO-DIMM. When they say "desktop" — DIMM. Never mix these up.
+  </div>
+
+  <h3>1.2 Display Types</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Type</th><th>Description</th><th>Key Fact</th></tr>
+    <tr><td>TN (Twisted Nematic)</td><td>Oldest, cheapest LCD</td><td>Fast response time, poor viewing angles</td></tr>
+    <tr><td>IPS (In-Plane Switching)</td><td>Better color accuracy</td><td>Wide viewing angles, preferred for design work</td></tr>
+    <tr><td>VA (Vertical Alignment)</td><td>Best contrast ratio</td><td>Good for movies; slower than TN</td></tr>
+    <tr><td>OLED</td><td>Organic LED, no backlight</td><td>True blacks, great color; risk of burn-in</td></tr>
+    <tr><td>LED</td><td>LCD with LED backlight</td><td>Most common laptop display type</td></tr>
+  </table></div>
+
+  <h3>1.3 Laptop Display Components</h3>
+  <ul>
+    <li><strong>Inverter:</strong> Converts DC to AC to power CCFL backlights (older laptops). If screen is dim, check inverter first.</li>
+    <li><strong>CCFL:</strong> Cold Cathode Fluorescent Lamp — older backlight tech, replaced by LED.</li>
+    <li><strong>Digitizer:</strong> The touch-sensitive layer on top of the display. Separate from the LCD panel.</li>
+    <li><strong>Webcam:</strong> Built into the display bezel; connects via USB internally.</li>
+    <li><strong>Wi-Fi antenna:</strong> Runs along the display lid edges for better signal reception.</li>
+  </ul>
+
+  <h3>1.4 Mobile Connectivity</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Technology</th><th>Standard</th><th>Notes</th></tr>
+    <tr><td>Bluetooth</td><td>IEEE 802.15.1</td><td>Short range (~10m), PAN (Personal Area Network)</td></tr>
+    <tr><td>Wi-Fi</td><td>IEEE 802.11</td><td>WLAN, various versions (a/b/g/n/ac/ax)</td></tr>
+    <tr><td>NFC</td><td>Near Field Communication</td><td>Very short range (< 4cm), used for tap-to-pay</td></tr>
+    <tr><td>Cellular</td><td>4G LTE / 5G</td><td>Requires SIM card; 5G is the current standard</td></tr>
+    <tr><td>GPS</td><td>Global Positioning System</td><td>Receive-only; does not transmit</td></tr>
+    <tr><td>IR</td><td>Infrared</td><td>Line-of-sight; used for remote controls</td></tr>
+  </table></div>
+
+  <h3>1.5 Mobile Device Accessories &amp; Ports</h3>
+  <ul>
+    <li><strong>USB-C:</strong> Reversible connector, supports USB, DisplayPort, Thunderbolt, and power delivery.</li>
+    <li><strong>Thunderbolt 3/4:</strong> Uses USB-C connector; up to 40 Gbps; can daisy-chain devices.</li>
+    <li><strong>Lightning:</strong> Apple proprietary connector (older iPhones/iPads).</li>
+    <li><strong>microUSB:</strong> Older Android standard, replaced by USB-C.</li>
+    <li><strong>SD Card / microSD:</strong> Removable flash storage; used in cameras and phones.</li>
+    <li><strong>Docking Station:</strong> Expands laptop ports; connects via USB-C or Thunderbolt.</li>
+    <li><strong>Port Replicator:</strong> Similar to a dock but typically mirrors only existing ports.</li>
+  </ul>
+
+  <div class="mnemonic">
+    <strong>Mnemonic — Mobile Connectivity:</strong> "Be Wise, Never Cell GPS In Rain" = Bluetooth, Wi-Fi, NFC, Cellular, GPS, IR
+  </div>
+
+  <h3>1.6 Mobile Device Synchronization</h3>
+  <ul>
+    <li>Sync via USB cable, Bluetooth, or Wi-Fi</li>
+    <li>Cloud sync: iCloud (Apple), Google Drive/OneDrive (Android/Windows)</li>
+    <li><strong>MDM (Mobile Device Management):</strong> Enterprise solution to manage and secure mobile devices remotely</li>
+    <li><strong>ActiveSync:</strong> Microsoft protocol for syncing email, calendar, contacts to mobile devices</li>
+  </ul>
+
+  <hr class="section-divider">
+
+  <!-- ===================== DOMAIN 2 ===================== -->
+  <h2 class="domain" id="domain2">Domain 2: Networking</h2>
+  <div class="domain-header">
+    <span>Protocols, ports, TCP/IP, wireless, network hardware</span>
+    <span class="pct">20%</span>
+  </div>
+
+  <h3>2.1 TCP/IP Basics</h3>
+  <ul>
+    <li><strong>IP Address:</strong> Logical address identifying a device on a network.</li>
+    <li><strong>IPv4:</strong> 32-bit, written as 4 octets (e.g., 192.168.1.1), ~4.3 billion addresses.</li>
+    <li><strong>IPv6:</strong> 128-bit, written in hex with colons (e.g., 2001:db8::1), nearly unlimited addresses.</li>
+    <li><strong>Subnet Mask:</strong> Defines the network vs. host portion of an IP address.</li>
+    <li><strong>Default Gateway:</strong> The router IP — where traffic goes to reach outside the local network.</li>
+    <li><strong>DNS:</strong> Translates domain names to IP addresses. Default port: 53.</li>
+    <li><strong>DHCP:</strong> Automatically assigns IP, subnet mask, gateway, and DNS to clients. Port: 67/68.</li>
+  </ul>
+
+  <h3>2.2 Critical Ports — MUST MEMORIZE</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Port</th><th>Protocol</th><th>Description</th></tr>
+    <tr><td>20/21</td><td>FTP</td><td>File Transfer Protocol (20=data, 21=control)</td></tr>
+    <tr><td>22</td><td>SSH</td><td>Secure Shell — encrypted remote access</td></tr>
+    <tr><td>23</td><td>Telnet</td><td>Unencrypted remote access — insecure, avoid</td></tr>
+    <tr><td>25</td><td>SMTP</td><td>Sending email</td></tr>
+    <tr><td>53</td><td>DNS</td><td>Domain Name System</td></tr>
+    <tr><td>67/68</td><td>DHCP</td><td>67=server, 68=client</td></tr>
+    <tr><td>80</td><td>HTTP</td><td>Unencrypted web traffic</td></tr>
+    <tr><td>110</td><td>POP3</td><td>Receiving email (downloads, deletes from server)</td></tr>
+    <tr><td>143</td><td>IMAP</td><td>Receiving email (syncs, keeps on server)</td></tr>
+    <tr><td>443</td><td>HTTPS</td><td>Encrypted web traffic (TLS)</td></tr>
+    <tr><td>3389</td><td>RDP</td><td>Remote Desktop Protocol (Windows)</td></tr>
+    <tr><td>137-139</td><td>NetBIOS/SMB</td><td>Windows file sharing</td></tr>
+    <tr><td>445</td><td>SMB</td><td>Windows file sharing (direct, no NetBIOS)</td></tr>
+  </table></div>
+
+  <div class="tip-box">
+    <strong>Andrew's Tip:</strong> Port questions are easy points — memorize all ports in this table. They WILL appear on the exam. Use flashcards if needed.
+  </div>
+
+  <h3>2.3 IP Address Classes &amp; Private Ranges</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Class</th><th>Public Range</th><th>Private Range</th><th>Default Subnet</th></tr>
+    <tr><td>A</td><td>1.0.0.0 – 126.255.255.255</td><td>10.0.0.0 – 10.255.255.255</td><td>255.0.0.0 (/8)</td></tr>
+    <tr><td>B</td><td>128.0.0.0 – 191.255.255.255</td><td>172.16.0.0 – 172.31.255.255</td><td>255.255.0.0 (/16)</td></tr>
+    <tr><td>C</td><td>192.0.0.0 – 223.255.255.255</td><td>192.168.0.0 – 192.168.255.255</td><td>255.255.255.0 (/24)</td></tr>
+    <tr><td>APIPA</td><td>N/A</td><td>169.254.0.0 – 169.254.255.255</td><td>Self-assigned when DHCP fails</td></tr>
+    <tr><td>Loopback</td><td>127.0.0.1</td><td>Always refers to local machine</td><td>Used for testing NIC</td></tr>
+  </table></div>
+
+  <div class="mnemonic">
+    <strong>Mnemonic — Private ranges:</strong> "All Businesses Carry" = A=10.x.x.x, B=172.16-31.x.x, C=192.168.x.x
+  </div>
+
+  <h3>2.4 Wireless Standards</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Standard</th><th>Name</th><th>Frequency</th><th>Max Speed</th><th>Notes</th></tr>
+    <tr><td>802.11a</td><td>Wi-Fi 1</td><td>5 GHz</td><td>54 Mbps</td><td>Less interference, shorter range</td></tr>
+    <tr><td>802.11b</td><td>Wi-Fi 2</td><td>2.4 GHz</td><td>11 Mbps</td><td>Oldest, longest range, most interference</td></tr>
+    <tr><td>802.11g</td><td>Wi-Fi 3</td><td>2.4 GHz</td><td>54 Mbps</td><td>Backward compatible with b</td></tr>
+    <tr><td>802.11n</td><td>Wi-Fi 4</td><td>2.4 / 5 GHz</td><td>600 Mbps</td><td>MIMO antennas; dual-band</td></tr>
+    <tr><td>802.11ac</td><td>Wi-Fi 5</td><td>5 GHz</td><td>3.5 Gbps</td><td>MU-MIMO; beamforming</td></tr>
+    <tr><td>802.11ax</td><td>Wi-Fi 6/6E</td><td>2.4 / 5 / 6 GHz</td><td>9.6 Gbps</td><td>OFDMA; best for dense environments</td></tr>
+  </table></div>
+
+  <h3>2.5 Network Hardware</h3>
+  <ul>
+    <li><strong>Hub:</strong> Layer 1 device — broadcasts all traffic to all ports. Dumb device. Rarely used today.</li>
+    <li><strong>Switch:</strong> Layer 2 device — uses MAC addresses to send traffic only to the correct port. Efficient.</li>
+    <li><strong>Router:</strong> Layer 3 device — uses IP addresses to route traffic between networks.</li>
+    <li><strong>WAP (Wireless Access Point):</strong> Provides wireless access; connects to wired network via Ethernet.</li>
+    <li><strong>Firewall:</strong> Filters traffic based on rules; can be hardware or software.</li>
+    <li><strong>Modem:</strong> Modulates/demodulates signal from ISP (DSL, cable, fiber).</li>
+    <li><strong>PoE Switch:</strong> Power over Ethernet — provides power to devices (WAPs, IP cameras) through the network cable.</li>
+    <li><strong>Patch Panel:</strong> Passive device that organizes cable runs; connects to switch via patch cables.</li>
+  </ul>
+
+  <h3>2.6 Network Cables</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Cable Type</th><th>Max Speed</th><th>Max Length</th><th>Connector</th></tr>
+    <tr><td>Cat 5</td><td>100 Mbps</td><td>100m</td><td>RJ-45</td></tr>
+    <tr><td>Cat 5e</td><td>1 Gbps</td><td>100m</td><td>RJ-45</td></tr>
+    <tr><td>Cat 6</td><td>1 Gbps / 10 Gbps (55m)</td><td>100m</td><td>RJ-45</td></tr>
+    <tr><td>Cat 6a</td><td>10 Gbps</td><td>100m</td><td>RJ-45</td></tr>
+    <tr><td>Coaxial (RG-6)</td><td>Varies</td><td>Varies</td><td>F-connector / BNC</td></tr>
+    <tr><td>Fiber (Single-mode)</td><td>100+ Gbps</td><td>40+ km</td><td>LC / SC / ST</td></tr>
+    <tr><td>Fiber (Multi-mode)</td><td>10+ Gbps</td><td>~2 km</td><td>LC / SC / ST</td></tr>
+  </table></div>
+
+  <div class="tip-box">
+    <strong>Key Rule:</strong> All copper Ethernet cables (Cat 5 – Cat 6a) have a max run of 100 meters. This is always the answer when asked about maximum segment length.
+  </div>
+
+  <h3>2.7 Network Types</h3>
+  <ul>
+    <li><strong>LAN:</strong> Local Area Network — within a building/campus.</li>
+    <li><strong>WAN:</strong> Wide Area Network — connects multiple LANs over large distances (internet is a WAN).</li>
+    <li><strong>MAN:</strong> Metropolitan Area Network — city-wide network.</li>
+    <li><strong>PAN:</strong> Personal Area Network — very short range (Bluetooth).</li>
+    <li><strong>WLAN:</strong> Wireless LAN — Wi-Fi network.</li>
+    <li><strong>VLAN:</strong> Virtual LAN — logical segmentation of a network using a managed switch.</li>
+    <li><strong>VPN:</strong> Virtual Private Network — encrypted tunnel over the internet.</li>
+  </ul>
+
+  <hr class="section-divider">
+
+  <!-- ===================== DOMAIN 3 ===================== -->
+  <h2 class="domain" id="domain3">Domain 3: Hardware</h2>
+  <div class="domain-header">
+    <span>CPUs, RAM, storage, motherboards, power supplies, peripherals, printers</span>
+    <span class="pct">25%</span>
+  </div>
+
+  <h3>3.1 CPUs (Processors)</h3>
+  <ul>
+    <li><strong>Intel sockets:</strong> LGA (Land Grid Array) — pins are on the motherboard, not the CPU.</li>
+    <li><strong>AMD sockets:</strong> AM4/AM5 — PGA (Pin Grid Array) — pins are on the CPU (AM4) or LGA (AM5).</li>
+    <li><strong>Cores:</strong> More cores = better multitasking. Dual-core, quad-core, octa-core, etc.</li>
+    <li><strong>Threads:</strong> Hyper-Threading (Intel) / SMT (AMD) allows 2 threads per core.</li>
+    <li><strong>Cache:</strong> L1 (fastest, smallest), L2, L3 (largest, shared between cores).</li>
+    <li><strong>Clock speed:</strong> GHz — how many cycles per second. Higher = faster (same generation).</li>
+    <li><strong>TDP:</strong> Thermal Design Power — how much heat a CPU produces (in watts).</li>
+    <li><strong>32-bit vs 64-bit:</strong> 32-bit can address up to 4 GB RAM. 64-bit can address terabytes.</li>
+  </ul>
+
+  <div class="tip-box">
+    <strong>Key Fact:</strong> Intel = LGA socket (pins on motherboard). AMD AM4 = PGA (pins on CPU). You WILL see this on the exam.
+  </div>
+
+  <h3>3.2 RAM (Memory)</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Type</th><th>Form Factor</th><th>Used In</th></tr>
+    <tr><td>DDR4</td><td>DIMM (288-pin)</td><td>Desktop</td></tr>
+    <tr><td>DDR4</td><td>SO-DIMM (260-pin)</td><td>Laptop</td></tr>
+    <tr><td>DDR5</td><td>DIMM (288-pin)</td><td>Desktop (newer)</td></tr>
+    <tr><td>ECC RAM</td><td>DIMM</td><td>Servers — detects/corrects memory errors</td></tr>
+  </table></div>
+  <ul>
+    <li><strong>Dual-channel:</strong> Install RAM in matching pairs for ~2x bandwidth. Use same slots (A1+B1 or A2+B2).</li>
+    <li><strong>Speed:</strong> Measured in MHz (e.g., DDR4-3200). Faster RAM improves performance.</li>
+    <li><strong>RAM must match:</strong> Speed, generation (DDR4 slot ≠ DDR5 stick), and voltage.</li>
+  </ul>
+
+  <h3>3.3 Storage</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Type</th><th>Interface</th><th>Speed</th><th>Notes</th></tr>
+    <tr><td>HDD</td><td>SATA III</td><td>~150 MB/s</td><td>Mechanical, spinning platters; fragile</td></tr>
+    <tr><td>SSD (2.5")</td><td>SATA III</td><td>~550 MB/s</td><td>Drop-in replacement for HDD</td></tr>
+    <tr><td>M.2 SATA</td><td>SATA / M.2 slot</td><td>~550 MB/s</td><td>Uses SATA protocol in M.2 form factor</td></tr>
+    <tr><td>M.2 NVMe</td><td>PCIe / M.2 slot</td><td>3,500+ MB/s</td><td>Fastest consumer storage; uses PCIe lanes</td></tr>
+    <tr><td>Optical (CD/DVD/Blu-ray)</td><td>SATA</td><td>Low</td><td>Becoming obsolete</td></tr>
+  </table></div>
+  <ul>
+    <li><strong>M.2 Key types:</strong> M-key supports NVMe (PCIe) and SATA. B-key supports SATA only. B+M key supports both.</li>
+    <li><strong>RAID 0:</strong> Striping — faster, NO redundancy. Loses data if one drive fails.</li>
+    <li><strong>RAID 1:</strong> Mirroring — duplicate data on 2 drives. Survives one drive failure.</li>
+    <li><strong>RAID 5:</strong> Striping with parity — minimum 3 drives; survives one drive failure.</li>
+    <li><strong>RAID 10:</strong> Mirror + Stripe — minimum 4 drives; fast and redundant.</li>
+  </ul>
+
+  <div class="mnemonic">
+    <strong>Mnemonic — RAID:</strong> "0 = Zero redundancy, 1 = One mirror, 5 = Five is fancy parity, 10 = Ten is the best of both"
+  </div>
+
+  <h3>3.4 Motherboard</h3>
+  <ul>
+    <li><strong>Form factors:</strong> ATX (standard, 12"x9.6"), Micro-ATX (smaller), Mini-ITX (smallest).</li>
+    <li><strong>Chipset:</strong> Controls communication between CPU, RAM, and peripherals.</li>
+    <li><strong>BIOS/UEFI:</strong> Firmware that initializes hardware at boot. UEFI is modern (supports drives >2TB, secure boot, GUI).</li>
+    <li><strong>CMOS:</strong> Stores BIOS settings. CMOS battery (CR2032) keeps settings when power is off.</li>
+    <li><strong>POST:</strong> Power-On Self-Test — runs at startup; beeps indicate hardware errors.</li>
+    <li><strong>Expansion slots:</strong> PCIe x16 (GPU), PCIe x1 (small cards), PCIe x4/x8.</li>
+    <li><strong>Front panel connectors:</strong> Power button, reset button, HDD LED, power LED — connect to F_PANEL header.</li>
+  </ul>
+
+  <h3>3.5 Power Supplies (PSU)</h3>
+  <ul>
+    <li><strong>Wattage:</strong> Choose PSU with ~20-30% headroom above your system's needs.</li>
+    <li><strong>80 Plus ratings:</strong> Bronze → Silver → Gold → Platinum → Titanium (efficiency ratings).</li>
+    <li><strong>Connectors:</strong> 24-pin ATX (motherboard), 8-pin EPS (CPU), PCIe 6/8-pin (GPU), SATA power, Molex.</li>
+    <li><strong>Modular PSU:</strong> Detachable cables — cleaner builds, better airflow.</li>
+    <li><strong>Rails:</strong> +12V (most power), +5V, +3.3V, -12V, +5VSB (standby).</li>
+  </ul>
+
+  <h3>3.6 Cooling</h3>
+  <ul>
+    <li><strong>Air cooling:</strong> Heat sink + fan. Thermal paste between CPU and heat sink is critical.</li>
+    <li><strong>Liquid cooling (AIO):</strong> All-In-One coolers — pump + radiator + fans. Better for high-performance.</li>
+    <li><strong>Case fans:</strong> Front = intake (cool air in), rear/top = exhaust (hot air out).</li>
+    <li><strong>Thermal paste:</strong> Apply pea-sized amount to center of CPU. Spreads under pressure.</li>
+  </ul>
+
+  <h3>3.7 Printers</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Type</th><th>How It Works</th><th>Key Facts</th></tr>
+    <tr><td>Laser</td><td>Toner fused with heat to paper</td><td>Fast, best for text; uses toner cartridges</td></tr>
+    <tr><td>Inkjet</td><td>Liquid ink sprayed onto paper</td><td>Best for photos; can clog if unused</td></tr>
+    <tr><td>Thermal</td><td>Heat activates special paper</td><td>No ink/toner; used for receipts</td></tr>
+    <tr><td>Impact/Dot Matrix</td><td>Pins strike ribbon onto paper</td><td>Noisy; can print multipart forms (carbon copy)</td></tr>
+    <tr><td>3D Printer</td><td>Builds layers of filament</td><td>FDM most common; uses ABS or PLA filament</td></tr>
+  </table></div>
+
+  <h4>Laser Printer Process (in order):</h4>
+  <ol>
+    <li><strong>Processing</strong> — RIP converts document to bitmap</li>
+    <li><strong>Charging</strong> — Drum is charged to -600V by primary corona wire</li>
+    <li><strong>Exposing</strong> — Laser writes image on drum (reduces charge to -100V where toner goes)</li>
+    <li><strong>Developing</strong> — Toner sticks to exposed areas</li>
+    <li><strong>Transferring</strong> — Toner transfers from drum to paper via transfer corona wire</li>
+    <li><strong>Fusing</strong> — Heat and pressure bond toner to paper</li>
+    <li><strong>Cleaning</strong> — Remaining toner wiped from drum</li>
+  </ol>
+
+  <div class="mnemonic">
+    <strong>Mnemonic — Laser Print Steps:</strong> "Please Create Every Document Through Fusing Carefully" = Processing, Charging, Exposing, Developing, Transferring, Fusing, Cleaning
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- ===================== DOMAIN 4 ===================== -->
+  <h2 class="domain" id="domain4">Domain 4: Virtualization &amp; Cloud Computing</h2>
+  <div class="domain-header">
+    <span>VMs, hypervisors, cloud service models, cloud deployment models</span>
+    <span class="pct">11%</span>
+  </div>
+
+  <h3>4.1 Virtualization Concepts</h3>
+  <ul>
+    <li><strong>Hypervisor:</strong> Software that creates and manages virtual machines.</li>
+    <li><strong>Type 1 Hypervisor (Bare-metal):</strong> Runs directly on hardware. Examples: VMware ESXi, Microsoft Hyper-V, Xen. Used in data centers.</li>
+    <li><strong>Type 2 Hypervisor (Hosted):</strong> Runs on top of an OS. Examples: VMware Workstation, VirtualBox, Parallels. Used on desktops.</li>
+    <li><strong>VM (Virtual Machine):</strong> Software-emulated computer. Has its own virtual CPU, RAM, storage, and NIC.</li>
+    <li><strong>Guest OS:</strong> The OS running inside a VM.</li>
+    <li><strong>Host OS:</strong> The OS the hypervisor runs on (Type 2 only).</li>
+    <li><strong>Snapshot:</strong> Point-in-time save of a VM's state. Quick way to revert to a known-good state.</li>
+    <li><strong>Container:</strong> Lightweight virtualization — shares host OS kernel. Docker is the most common. Faster than VMs.</li>
+  </ul>
+
+  <div class="tip-box">
+    <strong>Key Distinction:</strong> Type 1 = enterprise/server, runs on bare metal. Type 2 = personal/desktop, runs inside an OS. ESXi and Hyper-V (server role) = Type 1. VirtualBox and VMware Workstation = Type 2.
+  </div>
+
+  <h3>4.2 Cloud Service Models</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Model</th><th>What You Manage</th><th>Examples</th></tr>
+    <tr><td>IaaS (Infrastructure as a Service)</td><td>OS, apps, data — you manage everything above hardware</td><td>AWS EC2, Azure VMs, Google Compute Engine</td></tr>
+    <tr><td>PaaS (Platform as a Service)</td><td>Apps and data — provider manages OS and runtime</td><td>Google App Engine, Azure App Service, Heroku</td></tr>
+    <tr><td>SaaS (Software as a Service)</td><td>Nothing — provider manages everything</td><td>Microsoft 365, Gmail, Salesforce, Dropbox</td></tr>
+  </table></div>
+
+  <div class="mnemonic">
+    <strong>Mnemonic:</strong> "I Pick Software" = IaaS → PaaS → SaaS (you manage less and less as you go down the list)
+  </div>
+
+  <h3>4.3 Cloud Deployment Models</h3>
+  <ul>
+    <li><strong>Public Cloud:</strong> Resources owned and operated by a third-party provider (AWS, Azure, GCP). Shared infrastructure. Pay-as-you-go.</li>
+    <li><strong>Private Cloud:</strong> Cloud infrastructure used exclusively by one organization. More control, more cost.</li>
+    <li><strong>Hybrid Cloud:</strong> Combination of public and private. Common in enterprises. Sensitive data stays private, burst to public.</li>
+    <li><strong>Community Cloud:</strong> Shared by organizations with common interests (e.g., government agencies).</li>
+  </ul>
+
+  <h3>4.4 Cloud Concepts</h3>
+  <ul>
+    <li><strong>Metered utilization:</strong> Pay only for what you use.</li>
+    <li><strong>Rapid elasticity:</strong> Scale resources up or down quickly on demand.</li>
+    <li><strong>High availability:</strong> Resources spread across multiple locations to prevent downtime.</li>
+    <li><strong>Shared resources:</strong> Multiple users share the same physical hardware (multi-tenancy).</li>
+    <li><strong>File sync services:</strong> OneDrive, Google Drive, iCloud — sync files across devices.</li>
+    <li><strong>Virtual desktop (VDI):</strong> Desktop OS running in the cloud; accessed remotely.</li>
+  </ul>
+
+  <hr class="section-divider">
+
+  <!-- ===================== DOMAIN 5 ===================== -->
+  <h2 class="domain" id="domain5">Domain 5: Hardware &amp; Network Troubleshooting</h2>
+  <div class="domain-header">
+    <span>Troubleshooting methodology, hardware issues, network issues</span>
+    <span class="pct">29%</span>
+  </div>
+
+  <h3>5.1 CompTIA Troubleshooting Methodology (6 Steps)</h3>
+  <ol>
+    <li><strong>Identify the problem</strong> — Gather info, ask the user, check recent changes.</li>
+    <li><strong>Establish a theory of probable cause</strong> — Consider obvious causes first (question the obvious).</li>
+    <li><strong>Test the theory</strong> — If confirmed, proceed to fix. If not, establish a new theory.</li>
+    <li><strong>Establish a plan of action</strong> — Plan the fix, consider side effects.</li>
+    <li><strong>Implement the solution</strong> — Fix the problem.</li>
+    <li><strong>Verify full functionality &amp; prevent recurrence</strong> — Test, document, educate user.</li>
+  </ol>
+
+  <div class="mnemonic">
+    <strong>Mnemonic:</strong> "I Eat Tacos Every Friday, Voila!" = Identify, Establish theory, Test, Establish plan, Fix (Implement), Verify
+  </div>
+
+  <div class="tip-box">
+    <strong>Andrew's Tip:</strong> On the exam, step 2 says "question the obvious" — always check if the device is plugged in, powered on, or if the cable is connected before assuming a complex failure.
+  </div>
+
+  <h3>5.2 Common Hardware Problems &amp; Solutions</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Symptom</th><th>Likely Cause</th><th>Solution</th></tr>
+    <tr><td>No POST, no beeps</td><td>Dead PSU or CPU</td><td>Test PSU with multimeter; reseat CPU</td></tr>
+    <tr><td>Long beep + 2 short beeps</td><td>RAM issue</td><td>Reseat RAM; try different slots</td></tr>
+    <tr><td>Blue screen of death (BSOD)</td><td>Driver, RAM, or HDD issue</td><td>Check event viewer; run memory/disk diagnostics</td></tr>
+    <tr><td>PC shuts down unexpectedly</td><td>Overheating or PSU failure</td><td>Check temps; clean fans; test PSU</td></tr>
+    <tr><td>HDD clicking sound</td><td>Mechanical failure (head crash)</td><td>Back up immediately; replace drive</td></tr>
+    <tr><td>Capacitor bulge on motherboard</td><td>Failed capacitor</td><td>Replace motherboard</td></tr>
+    <tr><td>Screen flickering</td><td>Loose display cable or bad inverter (CCFL)</td><td>Reseat cable; replace inverter</td></tr>
+    <tr><td>Dim display</td><td>Failing backlight or inverter</td><td>Replace backlight or inverter</td></tr>
+    <tr><td>Dead pixel</td><td>LCD panel defect</td><td>Replace display panel</td></tr>
+    <tr><td>Ghost/phantom touch</td><td>Digitizer issue</td><td>Recalibrate or replace digitizer</td></tr>
+    <tr><td>Battery not charging</td><td>Bad battery, DC jack, or adapter</td><td>Test with known-good adapter; replace battery</td></tr>
+    <tr><td>Slow performance</td><td>Low RAM, fragmented HDD, malware</td><td>Add RAM; defrag (HDD only!); run antivirus</td></tr>
+  </table></div>
+
+  <h3>5.3 Common Network Problems &amp; Solutions</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Symptom</th><th>Likely Cause</th><th>Solution</th></tr>
+    <tr><td>169.254.x.x IP address</td><td>DHCP server unreachable (APIPA)</td><td>Check DHCP server; release/renew IP (ipconfig /release, /renew)</td></tr>
+    <tr><td>No internet but local network works</td><td>DNS or default gateway issue</td><td>Check DNS settings; ping gateway; check router</td></tr>
+    <tr><td>Slow network speed</td><td>Duplex mismatch, bad cable, interference</td><td>Check NIC settings; replace cable; check for interference</td></tr>
+    <tr><td>Intermittent connectivity</td><td>Loose cable, failing NIC, or interference</td><td>Reseat cables; test with different port; check Wi-Fi channel</td></tr>
+    <tr><td>Cannot reach specific website</td><td>DNS issue or firewall block</td><td>Try IP directly; flush DNS (ipconfig /flushdns); check firewall</td></tr>
+    <tr><td>Duplicate IP address error</td><td>Static IP conflict</td><td>Change one device to DHCP or assign unique static IP</td></tr>
+  </table></div>
+
+  <h3>5.4 Key Network Troubleshooting Tools</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Command</th><th>Use</th></tr>
+    <tr><td>ping</td><td>Tests connectivity to another host using ICMP</td></tr>
+    <tr><td>ipconfig /all</td><td>Shows full IP configuration including MAC address</td></tr>
+    <tr><td>ipconfig /release</td><td>Releases DHCP lease</td></tr>
+    <tr><td>ipconfig /renew</td><td>Requests new DHCP lease</td></tr>
+    <tr><td>ipconfig /flushdns</td><td>Clears DNS resolver cache</td></tr>
+    <tr><td>tracert (Windows) / traceroute (Linux)</td><td>Shows path packets take to destination</td></tr>
+    <tr><td>nslookup</td><td>Queries DNS server for a domain name</td></tr>
+    <tr><td>netstat</td><td>Shows active connections and listening ports</td></tr>
+    <tr><td>arp -a</td><td>Shows ARP table (IP to MAC mappings)</td></tr>
+    <tr><td>pathping</td><td>Combines ping and tracert; shows packet loss at each hop</td></tr>
+  </table></div>
+
+  <h3>5.5 Printer Troubleshooting</h3>
+  <ul>
+    <li><strong>Streaks/lines on laser print:</strong> Dirty or worn drum → clean or replace drum unit.</li>
+    <li><strong>Faded print (laser):</strong> Low toner → shake cartridge or replace.</li>
+    <li><strong>Ghost image on laser:</strong> Fuser issue → replace fuser assembly.</li>
+    <li><strong>Smeared print (laser):</strong> Fuser not hot enough → replace fuser.</li>
+    <li><strong>Paper jams:</strong> Check all jam clearance areas; worn pickup rollers; wrong paper type.</li>
+    <li><strong>Blank pages:</strong> Laser — toner cartridge installed with tape still on. Inkjet — clogged heads.</li>
+    <li><strong>Print spooler issues:</strong> Stop and restart Print Spooler service; clear spool folder.</li>
+    <li><strong>Thermal printer fading:</strong> Using wrong type of thermal paper, or paper loaded backwards (shiny side up).</li>
+  </ul>
+
+  <hr class="section-divider">
+
+  <!-- ===================== PRACTICE QUESTIONS ===================== -->
+  <h2 class="domain" id="practice">Practice Questions</h2>
+  <p style="color:#555">50+ exam-style questions with answers and explanations. Try to answer before reading the answer!</p>
+
+  <h3>Mobile Devices</h3>
+
+  <div class="qa-block">
+    <div class="question">Q1. A technician needs to upgrade the RAM in a laptop. What type of RAM module should they use?</div>
+    <div class="options"><p>A) DIMM</p><p>B) SO-DIMM</p><p>C) ECC DIMM</p><p>D) RDIMM</p></div>
+    <div class="answer"><strong>Answer: B) SO-DIMM</strong><br>Laptops use SO-DIMM (Small Outline DIMM). DIMM is for desktop computers. ECC and RDIMM are server memory types.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q2. A user reports the laptop screen appears very dim even when set to full brightness. The screen content is barely visible. What is the most likely cause?</div>
+    <div class="options"><p>A) Dead pixels</p><p>B) Failed inverter</p><p>C) Corrupted display driver</p><p>D) Faulty digitizer</p></div>
+    <div class="answer"><strong>Answer: B) Failed inverter</strong><br>A dim screen (where content is still visible) typically indicates a failed inverter or backlight. The inverter powers the CCFL backlight on older laptops.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q3. Which wireless technology is used for contactless payment systems?</div>
+    <div class="options"><p>A) Bluetooth</p><p>B) Wi-Fi</p><p>C) NFC</p><p>D) IR</p></div>
+    <div class="answer"><strong>Answer: C) NFC</strong><br>NFC (Near Field Communication) operates at very short range (under 4 cm) and is the standard for tap-to-pay systems like Apple Pay and Google Pay.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q4. A user wants to connect their laptop to a second monitor and also charge the laptop using a single cable. Which port would support this?</div>
+    <div class="options"><p>A) HDMI</p><p>B) USB-A</p><p>C) USB-C / Thunderbolt</p><p>D) VGA</p></div>
+    <div class="answer"><strong>Answer: C) USB-C / Thunderbolt</strong><br>USB-C with Thunderbolt supports video output (DisplayPort), data transfer, and Power Delivery all over a single cable.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q5. What component would a technician replace if a touchscreen is unresponsive to touch but the display works fine?</div>
+    <div class="options"><p>A) LCD panel</p><p>B) Inverter</p><p>C) Digitizer</p><p>D) Webcam</p></div>
+    <div class="answer"><strong>Answer: C) Digitizer</strong><br>The digitizer is the touch-sensitive layer on top of the display. If the display works but touch doesn't, the digitizer is faulty.</div>
+  </div>
+
+  <h3>Networking</h3>
+
+  <div class="qa-block">
+    <div class="question">Q6. A computer is showing an IP address of 169.254.23.5. What does this indicate?</div>
+    <div class="options"><p>A) The computer has a static IP address</p><p>B) The DHCP server is unavailable</p><p>C) The computer is connected to the internet</p><p>D) The DNS server is offline</p></div>
+    <div class="answer"><strong>Answer: B) The DHCP server is unavailable</strong><br>169.254.x.x is an APIPA address. Windows assigns this automatically when it cannot reach a DHCP server.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q7. Which port does HTTPS use by default?</div>
+    <div class="options"><p>A) 80</p><p>B) 8080</p><p>C) 443</p><p>D) 8443</p></div>
+    <div class="answer"><strong>Answer: C) 443</strong><br>HTTPS uses port 443. HTTP uses port 80.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q8. What is the maximum cable length for a Cat 6 Ethernet cable run?</div>
+    <div class="options"><p>A) 55 meters</p><p>B) 100 meters</p><p>C) 150 meters</p><p>D) 500 meters</p></div>
+    <div class="answer"><strong>Answer: B) 100 meters</strong><br>All copper Ethernet categories have a maximum segment length of 100 meters.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q9. Which 802.11 standard operates exclusively on the 5 GHz band and offers speeds up to 3.5 Gbps?</div>
+    <div class="options"><p>A) 802.11n</p><p>B) 802.11g</p><p>C) 802.11ac</p><p>D) 802.11ax</p></div>
+    <div class="answer"><strong>Answer: C) 802.11ac (Wi-Fi 5)</strong><br>802.11ac operates only on the 5 GHz band and uses MU-MIMO and beamforming for speeds up to ~3.5 Gbps.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q10. A network device uses MAC addresses to forward frames only to the correct port. What device is this?</div>
+    <div class="options"><p>A) Hub</p><p>B) Router</p><p>C) Switch</p><p>D) Access Point</p></div>
+    <div class="answer"><strong>Answer: C) Switch</strong><br>A switch operates at Layer 2 and uses a MAC address table to forward frames only to the correct port.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q11. Which port is used by SSH?</div>
+    <div class="options"><p>A) 21</p><p>B) 22</p><p>C) 23</p><p>D) 25</p></div>
+    <div class="answer"><strong>Answer: B) 22</strong><br>SSH uses port 22. Telnet=23, FTP=21, SMTP=25.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q12. A company wants email that stays synchronized across all devices and retains messages on the server. Which protocol should they use?</div>
+    <div class="options"><p>A) POP3</p><p>B) SMTP</p><p>C) IMAP</p><p>D) FTP</p></div>
+    <div class="answer"><strong>Answer: C) IMAP</strong><br>IMAP keeps email on the server and syncs across all devices. POP3 downloads and typically deletes from the server.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q13. Which command displays all current TCP/IP configuration including MAC address?</div>
+    <div class="options"><p>A) ping</p><p>B) netstat</p><p>C) ipconfig /all</p><p>D) arp -a</p></div>
+    <div class="answer"><strong>Answer: C) ipconfig /all</strong><br>ipconfig /all shows all IP config details including MAC (physical) address, DHCP lease info, DNS, and gateway.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q14. A technician needs to verify DNS resolution for a specific domain. Which tool should be used?</div>
+    <div class="options"><p>A) tracert</p><p>B) ping</p><p>C) nslookup</p><p>D) netstat</p></div>
+    <div class="answer"><strong>Answer: C) nslookup</strong><br>nslookup queries a DNS server to resolve a hostname to an IP address.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q15. What server automatically assigns IP addresses to network devices?</div>
+    <div class="options"><p>A) DNS server</p><p>B) DHCP server</p><p>C) Web server</p><p>D) FTP server</p></div>
+    <div class="answer"><strong>Answer: B) DHCP server</strong><br>DHCP automatically assigns IP address, subnet mask, default gateway, and DNS to clients.</div>
+  </div>
+
+  <h3>Hardware</h3>
+
+  <div class="qa-block">
+    <div class="question">Q16. A new Intel CPU has no pins on it. What type of socket does the motherboard use?</div>
+    <div class="options"><p>A) PGA</p><p>B) LGA</p><p>C) BGA</p><p>D) ZIF</p></div>
+    <div class="answer"><strong>Answer: B) LGA</strong><br>Intel uses LGA (Land Grid Array) — pins are on the motherboard socket, not the CPU.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q17. A hard drive is making a clicking sound and failing to read data. What should the technician do FIRST?</div>
+    <div class="options"><p>A) Run CHKDSK</p><p>B) Defragment the drive</p><p>C) Back up all data immediately</p><p>D) Replace the SATA cable</p></div>
+    <div class="answer"><strong>Answer: C) Back up all data immediately</strong><br>Clicking indicates imminent mechanical failure. Back up data before the drive completely fails.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q18. Which RAID level provides disk striping with no redundancy?</div>
+    <div class="options"><p>A) RAID 0</p><p>B) RAID 1</p><p>C) RAID 5</p><p>D) RAID 10</p></div>
+    <div class="answer"><strong>Answer: A) RAID 0</strong><br>RAID 0 stripes data across drives for performance but has zero redundancy — one drive fails, all data is lost.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q19. What is the correct order of the laser printing process?</div>
+    <div class="options"><p>A) Charging, Processing, Exposing, Developing, Transferring, Fusing, Cleaning</p><p>B) Processing, Charging, Exposing, Developing, Transferring, Fusing, Cleaning</p><p>C) Processing, Exposing, Charging, Developing, Fusing, Transferring, Cleaning</p><p>D) Charging, Exposing, Processing, Transferring, Developing, Fusing, Cleaning</p></div>
+    <div class="answer"><strong>Answer: B)</strong><br>"Please Create Every Document Through Fusing Carefully" = Processing, Charging, Exposing, Developing, Transferring, Fusing, Cleaning.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q20. Which M.2 drive type uses the PCIe bus for maximum performance?</div>
+    <div class="options"><p>A) M.2 SATA</p><p>B) M.2 NVMe</p><p>C) M.2 IDE</p><p>D) M.2 SAS</p></div>
+    <div class="answer"><strong>Answer: B) M.2 NVMe</strong><br>NVMe drives use the PCIe bus and achieve 3,500+ MB/s. M.2 SATA is limited to ~550 MB/s.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q21. A technician replaces a laptop display but touchscreen no longer works. Display is fine. What was not replaced?</div>
+    <div class="options"><p>A) Inverter</p><p>B) LCD panel</p><p>C) Digitizer</p><p>D) Backlight</p></div>
+    <div class="answer"><strong>Answer: C) Digitizer</strong><br>The digitizer (touch sensor) is separate from the LCD. If display works but touch doesn't, the digitizer layer wasn't replaced.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q22. What PSU connector supplies power to the motherboard?</div>
+    <div class="options"><p>A) 8-pin EPS</p><p>B) 6-pin PCIe</p><p>C) 24-pin ATX</p><p>D) Molex</p></div>
+    <div class="answer"><strong>Answer: C) 24-pin ATX</strong><br>The 24-pin ATX connector powers the motherboard. 8-pin EPS = CPU. PCIe = GPU. Molex = older drives/fans.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q23. A laser printer produces ghost images of a previous print on every page. What component is faulty?</div>
+    <div class="options"><p>A) Toner cartridge</p><p>B) Fuser assembly</p><p>C) Transfer belt</p><p>D) Primary corona wire</p></div>
+    <div class="answer"><strong>Answer: B) Fuser assembly</strong><br>Ghost images indicate a fuser problem — residual toner not being fully fused leaves impressions on subsequent pages.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q24. Which RAM configuration provides approximately double the memory bandwidth using two identical sticks?</div>
+    <div class="options"><p>A) Single-channel</p><p>B) Dual-channel</p><p>C) Quad-channel</p><p>D) ECC mode</p></div>
+    <div class="answer"><strong>Answer: B) Dual-channel</strong><br>Dual-channel mode uses two matching RAM sticks in specific motherboard slots to effectively double memory bandwidth.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q25. A PC powers on but nothing appears on screen and no beep codes. What should the technician check FIRST?</div>
+    <div class="options"><p>A) Replace the CPU</p><p>B) Check monitor connection and power</p><p>C) Reflash the BIOS</p><p>D) Replace the RAM</p></div>
+    <div class="answer"><strong>Answer: B) Check monitor connection and power</strong><br>Always start with the obvious — verify the monitor is plugged in, powered on, and connected. This is "question the obvious" (step 2 of troubleshooting methodology).</div>
+  </div>
+
+  <h3>Virtualization &amp; Cloud</h3>
+
+  <div class="qa-block">
+    <div class="question">Q26. Which type of hypervisor runs directly on hardware without an underlying OS?</div>
+    <div class="options"><p>A) Type 2</p><p>B) Type 1</p><p>C) Container</p><p>D) Hosted</p></div>
+    <div class="answer"><strong>Answer: B) Type 1</strong><br>Type 1 (bare-metal) hypervisors run directly on hardware. Examples: VMware ESXi, Microsoft Hyper-V.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q27. The cloud provider manages the OS, middleware, and runtime. Developers deploy applications only. What cloud model is this?</div>
+    <div class="options"><p>A) IaaS</p><p>B) SaaS</p><p>C) PaaS</p><p>D) DaaS</p></div>
+    <div class="answer"><strong>Answer: C) PaaS</strong><br>Platform as a Service — provider manages everything up to the runtime/platform. You manage only your apps and data.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q28. Which cloud deployment model is used exclusively by a single organization?</div>
+    <div class="options"><p>A) Public cloud</p><p>B) Community cloud</p><p>C) Hybrid cloud</p><p>D) Private cloud</p></div>
+    <div class="answer"><strong>Answer: D) Private cloud</strong><br>A private cloud is dedicated to one organization, providing maximum control and security.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q29. A VM snapshot was taken before a software update that caused instability. What should the technician do?</div>
+    <div class="options"><p>A) Reinstall the OS</p><p>B) Revert to the snapshot</p><p>C) Clone the VM</p><p>D) Delete and recreate the VM</p></div>
+    <div class="answer"><strong>Answer: B) Revert to the snapshot</strong><br>A snapshot captures VM state at a point in time. Reverting restores the VM exactly as it was — fast and non-destructive.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q30. What distinguishes containers from traditional virtual machines?</div>
+    <div class="options"><p>A) Containers require more resources</p><p>B) Containers have their own full OS kernel</p><p>C) Containers share the host OS kernel</p><p>D) Containers cannot run multiple apps</p></div>
+    <div class="answer"><strong>Answer: C) Containers share the host OS kernel</strong><br>Containers share the host kernel, making them lightweight and fast. VMs each have their own full OS.</div>
+  </div>
+
+  <h3>Troubleshooting</h3>
+
+  <div class="qa-block">
+    <div class="question">Q31. After identifying the problem and establishing a theory, what is the NEXT step in CompTIA's methodology?</div>
+    <div class="options"><p>A) Implement the solution</p><p>B) Test the theory</p><p>C) Document the findings</p><p>D) Establish a plan of action</p></div>
+    <div class="answer"><strong>Answer: B) Test the theory</strong><br>Step 3 is Test the Theory. Steps: Identify → Establish Theory → Test Theory → Establish Plan → Implement → Verify.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q32. A user cannot print. Printer is online and other users can print. What should the technician check FIRST?</div>
+    <div class="options"><p>A) Replace the printer driver</p><p>B) Check the print queue/spooler</p><p>C) Reinstall the OS</p><p>D) Replace the network cable</p></div>
+    <div class="answer"><strong>Answer: B) Check the print queue/spooler</strong><br>Since others can print, the issue is local. Check for stuck jobs and verify the Print Spooler service is running.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q33. Task Manager shows memory usage at 95% at idle. What is the best solution?</div>
+    <div class="options"><p>A) Defragment the hard drive</p><p>B) Add more RAM</p><p>C) Reinstall Windows</p><p>D) Replace the CPU</p></div>
+    <div class="answer"><strong>Answer: B) Add more RAM</strong><br>95% memory at idle means the system lacks RAM. Adding RAM is the correct fix. Defragging only helps mechanical HDDs.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q34. A laptop's built-in Wi-Fi stopped working. A USB Wi-Fi adapter works fine. Most likely cause?</div>
+    <div class="options"><p>A) Corrupted Wi-Fi driver for internal card</p><p>B) Faulty router</p><p>C) Wrong SSID configured</p><p>D) IP address conflict</p></div>
+    <div class="answer"><strong>Answer: A) Corrupted Wi-Fi driver for internal card</strong><br>USB Wi-Fi working proves network is fine. Issue is the internal card or its driver. Reinstall driver; replace card if needed.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q35. A workstation can access the internet but cannot access local network resources. Most likely cause?</div>
+    <div class="options"><p>A) Incorrect default gateway</p><p>B) Incorrect subnet mask</p><p>C) DNS server down</p><p>D) DHCP server down</p></div>
+    <div class="answer"><strong>Answer: B) Incorrect subnet mask</strong><br>Wrong subnet mask causes the device to think local hosts are on a different network. Internet works via gateway, but local communication fails.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q36. After replacing a laser toner cartridge, pages print completely blank. Most likely cause?</div>
+    <div class="options"><p>A) The fuser needs replacement</p><p>B) Protective tape not removed from cartridge</p><p>C) The drum is worn out</p><p>D) The transfer belt is faulty</p></div>
+    <div class="answer"><strong>Answer: B) Protective tape not removed from cartridge</strong><br>New toner cartridges have a tape sealing the toner. If not removed, no toner is released and pages print blank.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q37. A thermal receipt printer is producing faded output. What should the technician check?</div>
+    <div class="options"><p>A) Replace the fuser</p><p>B) Check thermal print head for dirt/damage</p><p>C) Replace the ink cartridge</p><p>D) Adjust the toner density</p></div>
+    <div class="answer"><strong>Answer: B) Check thermal print head for dirt/damage</strong><br>Thermal printers use no ink or toner — just a heated head. Faded output = dirty/damaged head or paper loaded wrong side up.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q38. Which command shows the routing path packets take to a remote host?</div>
+    <div class="options"><p>A) ping</p><p>B) netstat</p><p>C) arp</p><p>D) tracert</p></div>
+    <div class="answer"><strong>Answer: D) tracert</strong><br>tracert (Windows) shows each hop to the destination with response times. Used to identify where latency or drops occur.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q39. A PC powers on, reaches Windows login, then randomly reboots. Most likely cause?</div>
+    <div class="options"><p>A) Failed power button</p><p>B) Failing RAM or overheating</p><p>C) Corrupted MBR</p><p>D) Incorrect BIOS settings</p></div>
+    <div class="answer"><strong>Answer: B) Failing RAM or overheating</strong><br>Random reboots after successful POST and OS load typically indicate RAM errors, overheating, or PSU instability.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q40. A user receives an "IP address conflict" message. What should the technician do?</div>
+    <div class="options"><p>A) Run ipconfig /flushdns</p><p>B) Set IP to DHCP or assign a unique static IP</p><p>C) Replace the NIC</p><p>D) Restart the DNS server</p></div>
+    <div class="answer"><strong>Answer: B) Set IP to DHCP or assign a unique static IP</strong><br>An IP conflict means two devices share the same IP. Switch to DHCP or assign a unique static IP.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q41. What is the function of the fuser assembly in a laser printer?</div>
+    <div class="options"><p>A) Charges the drum to attract toner</p><p>B) Transfers toner from drum to paper</p><p>C) Uses heat and pressure to bond toner to paper</p><p>D) Cleans residual toner from the drum</p></div>
+    <div class="answer"><strong>Answer: C) Uses heat and pressure to bond toner to paper</strong><br>The fuser melts toner and permanently fuses it to paper using heat (~200°C) and pressure rollers.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q42. A user's computer shows a BSOD occasionally but starts normally after reboot. Best next step?</div>
+    <div class="options"><p>A) Replace the hard drive immediately</p><p>B) Check Windows Event Viewer for error details</p><p>C) Reinstall Windows</p><p>D) Replace the CPU</p></div>
+    <div class="answer"><strong>Answer: B) Check Windows Event Viewer for error details</strong><br>Event Viewer logs stop codes and details — diagnose before replacing hardware. Intermittent BSODs could be RAM, drivers, or storage.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q43. Which RAID level requires a minimum of 3 drives and can tolerate one drive failure?</div>
+    <div class="options"><p>A) RAID 0</p><p>B) RAID 1</p><p>C) RAID 5</p><p>D) RAID 10</p></div>
+    <div class="answer"><strong>Answer: C) RAID 5</strong><br>RAID 5 uses striping with parity, requires at least 3 drives, and survives one drive failure.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q44. A technician needs to connect an internal Wi-Fi card using the smallest possible internal connector. Which should they choose?</div>
+    <div class="options"><p>A) PCIe x16 card</p><p>B) Mini PCIe card</p><p>C) M.2 Wi-Fi card</p><p>D) USB Wi-Fi adapter</p></div>
+    <div class="answer"><strong>Answer: C) M.2 Wi-Fi card</strong><br>M.2 is the current standard for internal Wi-Fi cards — smaller than Mini PCIe and provides a clean internal connection.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q45. After completing a repair, a technician documents the issue and solution. Which step is this?</div>
+    <div class="options"><p>A) Establish a plan of action</p><p>B) Test the theory</p><p>C) Verify full system functionality</p><p>D) Identify the problem</p></div>
+    <div class="answer"><strong>Answer: C) Verify full system functionality</strong><br>Step 6 — Verify full functionality and prevent recurrence — includes testing the fix AND documenting the solution.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q46. Which display technology does not require a backlight, allowing for true blacks?</div>
+    <div class="options"><p>A) TN</p><p>B) IPS</p><p>C) VA</p><p>D) OLED</p></div>
+    <div class="answer"><strong>Answer: D) OLED</strong><br>OLED panels emit their own light per pixel. When a pixel is "off," it produces no light — resulting in true black. All LCD types require a backlight.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q47. A laptop battery (6 months old) drains very quickly. What should the technician check FIRST?</div>
+    <div class="options"><p>A) Replace the battery</p><p>B) Check for apps consuming excessive CPU/power</p><p>C) Replace the DC jack</p><p>D) Update the BIOS</p></div>
+    <div class="answer"><strong>Answer: B) Check for apps consuming excessive CPU/power</strong><br>Before replacing hardware, investigate software causes. A runaway process or background app can drain a battery quickly.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q48. A company needs employees to securely access the office network from home over the internet. What should be implemented?</div>
+    <div class="options"><p>A) VLAN</p><p>B) VPN</p><p>C) NAT</p><p>D) DHCP</p></div>
+    <div class="answer"><strong>Answer: B) VPN</strong><br>A VPN creates an encrypted tunnel over the internet, allowing remote workers to securely access corporate resources.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q49. What is the purpose of a PoE switch?</div>
+    <div class="options"><p>A) Increases network speed beyond gigabit</p><p>B) Provides both data and electrical power over Ethernet cable</p><p>C) Converts fiber to copper connections</p><p>D) Creates VLANs on the network</p></div>
+    <div class="answer"><strong>Answer: B) Provides both data and electrical power over Ethernet cable</strong><br>PoE delivers electrical power along with data over a standard Ethernet cable — used for IP cameras, VoIP phones, and WAPs.</div>
+  </div>
+
+  <div class="qa-block">
+    <div class="question">Q50. A technician is disposing of old hard drives with sensitive data. What is the MOST secure method?</div>
+    <div class="options"><p>A) Delete all files and empty Recycle Bin</p><p>B) Format the drive</p><p>C) Physical destruction (shredding or degaussing)</p><p>D) Run a single-pass zero-write</p></div>
+    <div class="answer"><strong>Answer: C) Physical destruction (shredding or degaussing)</strong><br>Physical destruction makes recovery impossible. Deleting, formatting, or single-pass wipes can be recovered with forensic tools.</div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- ===================== ACRONYMS ===================== -->
+  <h2 class="domain" id="acronyms">Acronym Cheat Sheet</h2>
+  <p style="color:#555">Essential acronyms for the 220-1201 Core 1 exam — sorted alphabetically.</p>
+
+  <div class="table-wrap"><table class="acronym-table">
+    <tr><th>Acronym</th><th>Full Name</th><th>Quick Description</th></tr>
+    <tr><td>ACL</td><td>Access Control List</td><td>Rules that control network traffic</td></tr>
+    <tr><td>APIPA</td><td>Automatic Private IP Addressing</td><td>169.254.x.x — assigned when DHCP fails</td></tr>
+    <tr><td>ARP</td><td>Address Resolution Protocol</td><td>Maps IP addresses to MAC addresses</td></tr>
+    <tr><td>ATX</td><td>Advanced Technology eXtended</td><td>Standard desktop motherboard/PSU form factor</td></tr>
+    <tr><td>BIOS</td><td>Basic Input/Output System</td><td>Firmware that initializes hardware at boot</td></tr>
+    <tr><td>BNC</td><td>Bayonet Neill-Concelman</td><td>Coaxial cable connector type</td></tr>
+    <tr><td>CCFL</td><td>Cold Cathode Fluorescent Lamp</td><td>Older laptop display backlight technology</td></tr>
+    <tr><td>CMOS</td><td>Complementary Metal-Oxide Semiconductor</td><td>Chip storing BIOS settings; powered by CR2032 battery</td></tr>
+    <tr><td>CPU</td><td>Central Processing Unit</td><td>The processor — brain of the computer</td></tr>
+    <tr><td>DHCP</td><td>Dynamic Host Configuration Protocol</td><td>Automatically assigns IP configs; ports 67/68</td></tr>
+    <tr><td>DIMM</td><td>Dual Inline Memory Module</td><td>Desktop RAM form factor</td></tr>
+    <tr><td>DNS</td><td>Domain Name System</td><td>Translates domain names to IPs; port 53</td></tr>
+    <tr><td>ECC</td><td>Error-Correcting Code</td><td>RAM that detects and corrects memory errors (servers)</td></tr>
+    <tr><td>EPS</td><td>EPS12V / Extended Power Supply</td><td>8-pin CPU power connector</td></tr>
+    <tr><td>FTP</td><td>File Transfer Protocol</td><td>Transfer files; ports 20/21</td></tr>
+    <tr><td>GPU</td><td>Graphics Processing Unit</td><td>Dedicated video/graphics processor</td></tr>
+    <tr><td>HDD</td><td>Hard Disk Drive</td><td>Mechanical spinning storage</td></tr>
+    <tr><td>HTTP</td><td>HyperText Transfer Protocol</td><td>Unencrypted web; port 80</td></tr>
+    <tr><td>HTTPS</td><td>HTTP Secure</td><td>Encrypted web (TLS); port 443</td></tr>
+    <tr><td>IaaS</td><td>Infrastructure as a Service</td><td>Cloud: provider manages hardware</td></tr>
+    <tr><td>IMAP</td><td>Internet Message Access Protocol</td><td>Email receive; keeps on server; port 143</td></tr>
+    <tr><td>IP</td><td>Internet Protocol</td><td>Logical addressing for network communication</td></tr>
+    <tr><td>IR</td><td>Infrared</td><td>Line-of-sight wireless; TV remotes</td></tr>
+    <tr><td>LAN</td><td>Local Area Network</td><td>Network within a building</td></tr>
+    <tr><td>LCD</td><td>Liquid Crystal Display</td><td>Standard flat panel display technology</td></tr>
+    <tr><td>LED</td><td>Light-Emitting Diode</td><td>Backlight for LCD displays; also indicator lights</td></tr>
+    <tr><td>LGA</td><td>Land Grid Array</td><td>Intel CPU socket — pins on motherboard</td></tr>
+    <tr><td>MAC</td><td>Media Access Control</td><td>Physical hardware address of NIC (burned-in)</td></tr>
+    <tr><td>MDM</td><td>Mobile Device Management</td><td>Enterprise mobile device control system</td></tr>
+    <tr><td>MU-MIMO</td><td>Multi-User Multiple Input Multiple Output</td><td>Wi-Fi 5/6 tech for simultaneous multi-device connections</td></tr>
+    <tr><td>NAT</td><td>Network Address Translation</td><td>Maps private IPs to public IPs (done by router)</td></tr>
+    <tr><td>NFC</td><td>Near Field Communication</td><td>Very short range wireless (&lt;4cm); tap-to-pay</td></tr>
+    <tr><td>NIC</td><td>Network Interface Card</td><td>Hardware that connects PC to a network</td></tr>
+    <tr><td>NVMe</td><td>Non-Volatile Memory Express</td><td>Fast SSD protocol using PCIe bus</td></tr>
+    <tr><td>OLED</td><td>Organic Light-Emitting Diode</td><td>Display with no backlight; true blacks</td></tr>
+    <tr><td>PaaS</td><td>Platform as a Service</td><td>Cloud: provider manages OS and runtime</td></tr>
+    <tr><td>PAN</td><td>Personal Area Network</td><td>Short range network (Bluetooth)</td></tr>
+    <tr><td>PCIe</td><td>Peripheral Component Interconnect Express</td><td>High-speed expansion slot (GPU, NVMe, etc.)</td></tr>
+    <tr><td>PGA</td><td>Pin Grid Array</td><td>AMD AM4 socket — pins on CPU</td></tr>
+    <tr><td>PoE</td><td>Power over Ethernet</td><td>Power + data over Ethernet cable</td></tr>
+    <tr><td>POP3</td><td>Post Office Protocol v3</td><td>Email receive; downloads and deletes; port 110</td></tr>
+    <tr><td>POST</td><td>Power-On Self-Test</td><td>Hardware check run at boot by BIOS</td></tr>
+    <tr><td>PSU</td><td>Power Supply Unit</td><td>Converts AC to DC for PC components</td></tr>
+    <tr><td>RAID</td><td>Redundant Array of Independent Disks</td><td>Multiple drives for redundancy/performance</td></tr>
+    <tr><td>RAM</td><td>Random Access Memory</td><td>Volatile short-term system memory</td></tr>
+    <tr><td>RDP</td><td>Remote Desktop Protocol</td><td>Windows remote desktop; port 3389</td></tr>
+    <tr><td>SaaS</td><td>Software as a Service</td><td>Cloud: provider manages everything; e.g., Gmail</td></tr>
+    <tr><td>SATA</td><td>Serial Advanced Technology Attachment</td><td>Interface for HDDs and SSDs</td></tr>
+    <tr><td>SMB</td><td>Server Message Block</td><td>Windows file sharing protocol; port 445</td></tr>
+    <tr><td>SMTP</td><td>Simple Mail Transfer Protocol</td><td>Sending email; port 25</td></tr>
+    <tr><td>SO-DIMM</td><td>Small Outline Dual Inline Memory Module</td><td>Laptop RAM form factor</td></tr>
+    <tr><td>SSH</td><td>Secure Shell</td><td>Encrypted remote access; port 22</td></tr>
+    <tr><td>SSD</td><td>Solid-State Drive</td><td>Flash-based storage; no moving parts</td></tr>
+    <tr><td>TCP</td><td>Transmission Control Protocol</td><td>Reliable, connection-oriented protocol</td></tr>
+    <tr><td>TDP</td><td>Thermal Design Power</td><td>Max heat generated by CPU/GPU in watts</td></tr>
+    <tr><td>Telnet</td><td>Teletype Network</td><td>Unencrypted remote access; port 23 — avoid!</td></tr>
+    <tr><td>TN</td><td>Twisted Nematic</td><td>LCD type: fast, cheap, poor viewing angles</td></tr>
+    <tr><td>UDP</td><td>User Datagram Protocol</td><td>Fast, connectionless protocol (streaming, DNS)</td></tr>
+    <tr><td>UEFI</td><td>Unified Extensible Firmware Interface</td><td>Modern BIOS replacement; GUI, supports &gt;2TB drives</td></tr>
+    <tr><td>USB</td><td>Universal Serial Bus</td><td>Standard peripheral connection interface</td></tr>
+    <tr><td>VDI</td><td>Virtual Desktop Infrastructure</td><td>Desktop OS delivered from cloud/server</td></tr>
+    <tr><td>VLAN</td><td>Virtual Local Area Network</td><td>Logical network segmentation via managed switch</td></tr>
+    <tr><td>VM</td><td>Virtual Machine</td><td>Software-emulated computer running on a hypervisor</td></tr>
+    <tr><td>VPN</td><td>Virtual Private Network</td><td>Encrypted tunnel over the internet</td></tr>
+    <tr><td>WAN</td><td>Wide Area Network</td><td>Network spanning large distances (internet)</td></tr>
+    <tr><td>WAP</td><td>Wireless Access Point</td><td>Device providing Wi-Fi connectivity to a wired network</td></tr>
+    <tr><td>WLAN</td><td>Wireless Local Area Network</td><td>Wi-Fi network</td></tr>
+  </table></div>
+
+  <hr class="section-divider">
+
+  <!-- ===================== EXAM TIPS ===================== -->
+  <h2 class="domain" id="examtips">Exam Tips &amp; Strategies</h2>
+  <p style="color:#555">Andrew Ramdayal's proven strategies for passing the CompTIA A+ exam.</p>
+
+  <div class="exam-tip">
+    <strong>Tip 1: Eliminate Wrong Answers First</strong><br>
+    Cross off obviously wrong answers first. Narrowing to 2 choices raises your odds from 25% to 50%. Always eliminate before guessing.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 2: Read Every Word in the Question</strong><br>
+    CompTIA uses very specific language. Words like "FIRST," "BEST," "MOST likely," and "LEAST secure" change the answer entirely. Read the question twice before looking at answers.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 3: "Question the Obvious" — Check Simple Things First</strong><br>
+    The troubleshooting methodology says to consider obvious causes first. On scenario questions, the answer is often the simplest fix: check if it's plugged in, powered on, or if a cable is loose.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 4: Memorize All Ports</strong><br>
+    Port questions appear on every A+ exam. They are free points if memorized. Know: 20/21 (FTP), 22 (SSH), 23 (Telnet), 25 (SMTP), 53 (DNS), 67/68 (DHCP), 80 (HTTP), 110 (POP3), 143 (IMAP), 443 (HTTPS), 3389 (RDP).
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 5: Memorize the Laser Print Process in Order</strong><br>
+    This ALWAYS appears on the exam. "Please Create Every Document Through Fusing Carefully" = Processing, Charging, Exposing, Developing, Transferring, Fusing, Cleaning.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 6: Know APIPA — 169.254.x.x = DHCP Failure</strong><br>
+    If you see 169.254.x.x on the exam = DHCP server is unavailable. This is always the answer when that range is mentioned.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 7: PBQs — Do Them Last if Unsure</strong><br>
+    Performance-Based Questions appear at the beginning but take the most time. Flag them, answer easier multiple-choice first, then return to PBQs.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 8: 100 Meters — Always for Copper Ethernet</strong><br>
+    Maximum length for ANY copper Ethernet cable (Cat 5 through Cat 6a) is 100 meters. Memorize this number — it will appear on the exam.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 9: Know the Cloud Service Model Responsibilities</strong><br>
+    IaaS = you manage OS, apps, data. PaaS = you manage apps and data only. SaaS = you manage nothing. Think "I Pick Software."
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 10: Type 1 vs Type 2 Hypervisor</strong><br>
+    Type 1 = bare metal, directly on hardware (ESXi, Hyper-V Server) = enterprise. Type 2 = on top of OS (VirtualBox, VMware Workstation) = desktop.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 11: Intel = LGA (Pins on Board), AMD AM4 = PGA (Pins on CPU)</strong><br>
+    A CPU with no pins = LGA = Intel. Pins on CPU = PGA = AMD AM4. Common exam trap — know this cold.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 12: "Most Secure" = Most Restrictive</strong><br>
+    When asked for the MOST secure option: physical destruction > formatting, SSH > Telnet, HTTPS > HTTP. When asked "least disruptive," choose the gentlest option.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 13: Time Management — ~1 Minute Per Question</strong><br>
+    90 minutes, 90 questions. Don't spend 10 minutes on one hard question. Flag it, move on, come back at the end. Unanswered = wrong; a guess has a chance.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 14: For Scenario Questions — Diagnose Before Replacing</strong><br>
+    The exam rewards methodical troubleshooting. The FIRST step is almost always to diagnose/verify (check, test, inspect) rather than immediately replacing hardware.
+  </div>
+
+  <div class="exam-tip">
+    <strong>Tip 15: Practice Until You Can Explain Why — Not Just What</strong><br>
+    Take every practice exam available. For each wrong answer, understand WHY it's wrong. You should be able to explain each answer to someone else. Understanding beats memorization on this exam.
+  </div>
+
+  <div class="tip-box" style="margin-top:30px;">
+    <strong>Exam Info:</strong> 220-1201 Core 1 — maximum 90 questions, 90 minutes, passing score 675 out of 900. Mix of multiple-choice and performance-based questions (PBQs). Available at Pearson VUE testing centers or online proctored.
+  </div>
+
+  <hr class="section-divider">
+  <p style="text-align:center; color:#888; font-size:0.9em; padding-bottom:30px;">
+    CompTIA A+ 220-1201 Core 1 Study Guide &nbsp;|&nbsp; Based on Andrew Ramdayal's Udemy Course &nbsp;|&nbsp; Good luck on your exam!
+  </p>
+
+</div>
+</body>
+</html>
